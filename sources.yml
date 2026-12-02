@@ -1,0 +1,17 @@
+# The books and sites this book is based on, one entry each.
+# The key (here: mybook) is what you cite in a topic: #sources[@mybook[p. 42]]
+#
+# mybook:
+#   type: book
+#   title: Title of the book
+#   author: Surname, Name
+#   date: 2020
+#   edition: 3
+#   publisher: Publisher
+#
+# mysite:
+#   type: web
+#   title: Title of the page
+#   url:
+#     value: https://example.com
+#     date: 2026-12-02
